@@ -1,7 +1,7 @@
 # Blake Lazarine Portfolio Week 4
 ## Monday
 Today I just about completed building the boards used in the Training Modules. In the afternoon, I worked with Leo Glikbarg to understand and fix the code for the Slush Engine. It seems the developers forgot to include a case for using the B pins. The documentation for the system was poor, so we had to parse through the code and try to make sense of it. We were not able to finish by the end of the day, but did have a lead to follow.
-[[images/AnalyzingSlush_9-11-18.jpg]]
+[[images/AnalyzingSlush_9-11-18.JPG]]
 This image is from Tuesday but it is the same setup as was used on Monday
 ## Tuesday
 I worked with a group of people to plug in all of the connectors to the Perpetual Motion module.
@@ -40,5 +40,5 @@ I spent Thursday morning jumping around helping multiple groups with different p
 The image above is of the found sensor compared to an image of the correct sensor
 ## Friday
 A number of issues had been found throughout the week. After some modifications to the RPiMIB, I tested them with the Logic Analyzer. Output seen in image below.
-[[images/LogicAnalyzer_9-14-18.jpg]]
+[[images/LogicAnalyzer_9-14-18.JPG]]
 It seemed as though most of them were working, but one gave an I/O error no. 121. This error is not well-documented online. I spent most of the rest of the day isolating where this error was coming from, since it had occurred on another board (the one my partner and I are going to use). After swapping MIBs on a board which gave the error and one which did not, we concluded that the issue was not on the MIB, but on some other component in the setup. It is not yet known exactly which component this is, but I am planning on doing that next week.
