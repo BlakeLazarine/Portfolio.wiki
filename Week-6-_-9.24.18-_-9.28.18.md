@@ -1,0 +1,4 @@
+* Week 6
+** Monday
+Monday Morning, Leo and I showed a mentor the setup with the Pi SSH keys and the Wing IDE. We tested the built-in debugger and demonstrated Wing's remote development. Additionally, Alex and I figured out why our program for the robotic arm would crash whenever a button was pressed and solved the issue. We did this by comparing our main.py file with the one on github. This revealed how our code differed and made fixing our issue very easy. We began the process of automating the arm's actions. In the afternoon, I worked with Leo on preparing a Surface tablet for imaging. I also attached the encased ODrive Motor to the ODrive testing setup. The first implementation of ODrive is expected to be with the Guitar project, so we are beginning to simulate the ODrive's actions independently.
+** Tuesday
