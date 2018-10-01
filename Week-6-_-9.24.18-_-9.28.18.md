@@ -13,7 +13,7 @@ Stepper:
 Before:
 [[images/Guitar_in_9-27-18.JPG]]
 After:
-[[images/Guitar_out_9-27-18]]
+[[images/Guitar_out_9-27-18.JPG]]
 Slider:
 [[images/Slider_9-27-18.JPG]]
 ## Friday
