@@ -1,0 +1,8 @@
+# Week 7
+## Monday
+I spent Monday morning working with a few other students on putting the guitar project back together with the ODrive motor inside. This is the same process as was done last Thursday, but in reverse. It was slightly more difficult to put back together than it was to take apart. The pneumatic tubing had to be positioned in the exact right location and screw hole alignment had to be perfect in order for the screws to fit. In the afternoon, I worked on drilling holes in the guitar project base for the raspberry pi without a slush engine.
+## Tuesday
+On Tuesday I focused on drilling holes which secure the ODrive circuit board into place. I ran into the issue of the holes I drilled not lining up with the holes on the board. When I consulted Nathan about a better way of doing this in the future, he pointed out to me that my system could be significantly improved upon. I had thought it necessary to tap the holes drilled into the acrylic mount for the circuit board and then drill holes of the same size into the board in the project. He told me it would be better to leave the holes in the board as is, and drill slightly smaller holes into the acrylic in the project. This would allow for some amount of 'wiggle-room.' I will be sure to use this approach in the future. Needless to say, it is a good thing I am on software instead of hardware.
+## Wednesday
+## Thursday
+## Friday
