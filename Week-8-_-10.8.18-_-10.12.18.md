@@ -43,3 +43,4 @@ def is_busy(self):
         return True
 ```
 ## Friday
+In the morning, I could not work more on the ODrive until Nathan and Jack were done setting up the electronics. To pass the time, I worked on soldering together a circuit board used to read signal from high power situations. Though I did not quite finish this, I almost completed the task. In the afternoon, the Guitar was ready for ODrive. However, we can into a number of issues. Firstly, it seemed as though one of the USB ports on the Raspberry pi was not working with the ODrive. Then, it seemed the encoder was not sending proper signals. On Monday, I will be setting up a troubleshooting rig to try to isolate the issue so that it can be resolved quickly.
