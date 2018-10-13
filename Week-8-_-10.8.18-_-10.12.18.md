@@ -6,5 +6,40 @@ In the morning I went around the room helping people with setting up and using t
 ## Wednesday
 I was not in the DPEA on Wednesday due to the altered schedule this week
 ## Thursday
-Thursday morning, I tested a replacement sensor with the infinity mirror to determine if the issue was with the sensor. The replacement sensor worked perfectly! I artificially activated the sensor using a pair of pliers for their magnetic properties. Once this was done, I looked into physically replacing the sensor in the project, but this task appeared more daunting than it would be worth. I then began implementing a limit switch for the ODrive. I started this by using basic GPIO code on Pycharm wth remote development. Doing this also increased my familiarity with remote development with Pycharm.
+Thursday morning, I tested a replacement sensor with the infinity mirror to determine if the issue was with the sensor. The replacement sensor worked perfectly! I artificially activated the sensor using a pair of pliers for their magnetic properties. Once this was done, I looked into physically replacing the sensor in the project, but this task appeared more daunting than it would be worth. I then began implementing a limit switch for the ODrive. I started this by using basic GPIO code on Pycharm with remote development. Doing this also increased my familiarity with remote development with Pycharm. In the afternoon, I modified the ODrive Ease library to include a method for homing. This technique involved moving until a mechanical stop is reached and reading the encoder value. The chassis is then sent over to the other side until a mechanical stop is reached. The code compares the encoder reading for the distance traveled with the expected length of the track.
+```python
+# method to home ODrive using where the chassis is mechanically stopped
+# length is expected length of the track the ODrive takes
+# set length to -1 if you do not want the ODrive to check its homing
+# direction = 1 or -1 depending on which side of the track you want home to be at
+# use direction = 1 if you want the track to be of only positive location values
+def home(self, current, length, direction=1):
+    self.set_current(current * -1 * direction)
+    sleep(0.05)
+    while is_busy():
+        pass
+    self.set_zero(self.get_pos())
+
+    if not length == -1:
+        self.set_current(current * 1 * direction)
+        sleep(0.05)
+        while is_busy():
+            pass
+
+        # end pos should be length
+        if abs(self.get_pos() - length) > 50:
+            print('ODrive could not home correctly')
+            # maybe throw a more formal error here
+            return False
+
+    self.get_pos(0)
+    print('ODrive homed correctly')
+    return True
+
+def is_busy(self):
+    if(self.get_vel()) > 0:
+        return False
+    else:
+        return True
+```
 ## Friday
