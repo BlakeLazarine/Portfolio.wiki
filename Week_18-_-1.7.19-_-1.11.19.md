@@ -103,4 +103,13 @@ Mr. Shaeer had me look into buying astroturf for covering the top of the project
 
 Molly and I worked on simplifying the wiring for the Bernoulli. We cut out a lot of excess wires and crimped together ends for maximum efficiency. We did not get through all the wiring today, but are off to a good start.
 ## Thursday
+I spent Thursday morning working more with Molly on organizing the wiring. This process involves redirecting some wires, shortening others (with solder or crimps), and doing both so some. We were able to get quite a bit more done today but are still not done.
+Image of wire removed from the project at this point:
+
+By the afternoon the new 27:1 stepper motor we had ordered had arrived. I spent 6th period today replacing the 19:1 stepper with this new one. Not wanting to retrace the entire wire for the stepper motor, I used 2-sided crimps. It is generally best to do these with 2 people so that the crimps do not fall off of the wires, so doing it by myself this afternoon took a little bit longer than I had hoped. Nonetheless, I got it done by the end of the period. Also in this afternoon, Ken and Wade showed me the system the DPEA uses to monitor projects while they are at museums and how to implement this into my code. I will implement this into the Bernoulli in the near future before it goes off to MOXI.
 ## Friday
+This morning I tested the 27:1 stepper motor for the tilt and it seems to work very well. I tried pushing on the pipe and was not able to make it skip, even at steep angles. 27:1 seems like the best ratio. I found the limit values for both the tilt and the lateral motion and included those in the code. I spent a decent amount of time trying to find errors in the operation of the Bernoulli but have not been able to find any.
+
+Molly and I spent a little bit more time working on the wiring and cleaning the acrylic surfaces. We believe we are almost done, but still have a little bit more to do.
+
+In the afternoon I took a small break from the Bernoulli this afternoon to replace the encoder on the Guitar project. At some point in the transportation back from MOXI, it seems the encoder somehow broke. I am the person most knowledgeable and experienced with replacing the Guitar encoder and I could not make very much progress on my own this afternoon, so this seemed as good a time as any to replace the encoder. This operation took almost the entire period and I was not able to test the guitar afterwards. I kept aside the old encoder for later examination in case there the issue is not, in fact, a defunct encoder (but that seems unlikely based on the tests I ran).
