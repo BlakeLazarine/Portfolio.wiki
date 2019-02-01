@@ -13,22 +13,20 @@ I made the program run on startup of the Pi. Not long after doing this, there wa
 Once the second disk was ready, we used caulking to adhere the pieces together with the grate. and left it to dry overnight.
 
 ## Thursday
-dropped old tube into project.
-group effort to extract
-put in new blower tube
-to Moxi!
-put project on moxi wifi
-did setup process
-Brandon Science night
+Today is the day the Bernoulli is being sent to Moxi, so I spent the morning making finishing touches. Before we were able to install the new pipe, we accidentally dropped the old one inside the blower. Luckily, the fan was off, but this was bad nonetheless. It is rather difficult to extract things from the inside of the blower and this quickly became a group endeavor. We first tried using a magnetic stick but that did not work. Our last idea was to use two long pieces of metal as chopsticks. To make this easier, we added tape to the ends which increased traction between the sticks and the pipe. This was ultimately successful. As soon as this was complete, we attached the new blower pipe.
+
+We ran some testing to see if the calibration problem was still there. Unfortunately it was, but using the 3-button reboot combination worked every time I tested it. This was not a great solution, but it seemed like the only option we really had at that point.
+
+At the last moment, it seems the project power switch spontaneously broke on us. Molly, Mr. Harlow, and I spent about 15 minutes replacing the old switch with a new one.
+
+The project was sent off to Moxi! In the afternoon I went with Nathan to Moxi to get the projects set up. I only worked with the Bernoulli: got it connected to the Moxi Wifi, cleaned up the dust from both the inside and outside, and ran more testing. While at Moxi, I ran into no problems with the calibration.
+
+Afterwards, I went to the Brandon Elementary School Science Night to represent the DPEA. We took with us the Spin-o-graph, Music Machine, and Ball Wall projects and I helped present the first two. We found that kids were all really excited to use these projects, which was especially good for the Music Machine since this was the first time we did field testing with it as it is still in the prototype stage.
 ## Friday
-Was at Moxi to talk to press
-made it sleep after 3 minutes
-There was a problem with the project later
-seemed like encoder trouble so I brought 2 spares
-Did some more checks at Moxi
-Replaced encoder
-Ran more tests
-problem solved!
-decreased velocity gain values from 0.0005 to 0.0003. This made it move less abruptly, reducing strain
-put exhibit back on display
-based on mixpanel activity, everything seems to be fine!
+In the morning I went to Moxi for the launch of the DPEA exhibits. I spoke with a few journalists covering the story about the Bernoulli project and my role in it. While here, I made a quick change to have the project sleep after 3 minutes rather than 30 seconds.
+
+Shortly after returning to DP, I received news that the horizontal motion was having difficulties. I saw a video of it malfunctioning and came to the conclusion that the problem most likely lies with the encoder. It seems the encoder works about 1/2 of the time, which is somewhat strange as usually broken encoders plainly work none of the time. In the afternoon I went on my own to Moxi with a set of tools and 2 spare encoders to investigate and resolve the problem. Once getting there, the tests I ran made it seem more and more like an encoder problem. This would also explain the calibration issue which started on Wednesday. I replaced the encoder on the end and ran more tests. Everything seems to have been resolved. I think the problem originated with that slamming of the blower to both ends. With the internals of the project now being in a more controlled environment, it seems fairly unlikely that this problem re-occurs.
+
+In order to reduce strain on the internals, I reduced the acceleration of the horizontal motion. This turned out to be a relatively simple process, I just had to change the velocity gain value from 0.0005 to 0.0003 in the control loop run by the ODrive.
+
+I took the project back to the DPEA exhibition and it seems to be working perfectly. Since then, I have looked at the Bernoulli's Mixpanel activity, everything seems to be fine!
