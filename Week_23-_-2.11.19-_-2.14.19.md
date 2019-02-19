@@ -14,6 +14,7 @@ def keep_chuggin():
 ```
 ## Tuesday
 In the morning I moved my setup back to the machine shop and put the hoverboard motor in the lathe. Though the process was long, I was ultimately able to cut down the off-center parts of the motor so that nothing would be lopsided. Unfortunately, the low speed of rotation made it difficult to achieve a clean finished product, but this is not a serious problem. I completed this near the end of morning and brought the motor back to P1. 
+[[images/wk23.JPG]]
 ## Wednesday
 I was not at school on Wednesday, but I heard from Moxi of problems happening with the Bernoulli project. I read the description of their troubleshooting and concluded that the problem lies with the encoder. I sent am email with my ideas to people at Moxi and in the DPEA and have since checked Mixpanel and believe my findings were correct. In the afternoon I worked with Albert to re-allign the tracks for the drawing machine. We found a process of slowly tightening the screws holding the tracks down so that they would be perfectly parallel.
 ## Thursday
