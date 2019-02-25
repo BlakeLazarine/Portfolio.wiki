@@ -7,14 +7,15 @@ In the morning I attached the encoder mount to the hoverboard motor setup. After
 
 Taking a break from the hoverboard motor, I decided to work on controlling two odrive boards at once in a python script. Albert was working on this last week, but was out sick today, so I decided to take a shot at it. Noticing that odrivetool allows for connection to two ODrive boards, I decided to look into the source code for odrivetool. This turned out to be fairly complicated, but it did show the parameters in the odrive.find_all() command. I believe this is a good jumping off point for finding a solution, but did not find one today.
 
-In the afternoon I helped the group working on the Conference Sand Table with the ODrive motor controlling their central axis. 
+In the afternoon I helped the group working on the Conference Sand Table with the ODrive motor controlling their central axis. It seemed as though the motor was not receiving enough current to properly move the arm, causing calibration to fail. When I increased the calibration current, it seemed as though too much was drawn from the power supply, causing a temporary drop in power. It seems as though this power supply is too small to handle the loads we need for this motor. Interestingly, after we dropped the power once, it became super easy to do so again. We are hoping that we did not permanently damage the power supply.
 
-Idea for connecting 2 odrives
-Try to calibrate conference sand table
 ## Wednesday
-Almost broke everything but didnt. decided to switch to larger power supply
+In attempt to use a larger power supply, we decided the easiest thing to do was to have the central ODrive board connected to its own power supply. Because I did not believe danger could be transmitted over USB cable, I did not think to connect the grounds of the two power supplies. I figured that since I do not need to connect the pi to the same ground as the ODrive when plugging into the wall, I would not need to do so here. I was wrong. We created a small fire on the circuit board above the pi (Pi hat) and were afraid we broke everything in the project, including up to 3 ODrives. Luckily, our testing revealed that the only damage was to the Pi, Pi hat, and a fuse. We did not test the two basic motor controllers, so those still may be damaged.
+
+While I was not in engineering, Dylan switched the whole project over to the larger power supply.
 ## Thursday
-larger power supply want enough so decided to use the beast. Tested beast on hoverboard with 36 volts. made no difference
+Using the larger power supply, we still ran into the problems we were before, though at a higher threshold. We decided to use a different power supply which is absolutely massive. This power supply has the ability to set the voltage. Mr. Harlow had noted that the hoverboard motors generally run on 36 volts, while we had been running them with 24. We tested out the new power supply on only the hoverboard motor, but got no change in results.
+
 ## Friday
 Set up beast on sand table. made it calibrate. got stuck in some places. found wheel rubbing in some places. spacer was made. much smoother. seems good, but control loop is kind of slow to react. want new transmission
 
