@@ -14,16 +14,16 @@ In attempt to use a larger power supply, we decided the easiest thing to do was 
 
 While I was not in engineering, Dylan switched the whole project over to the larger power supply.
 ## Thursday
-Using the larger power supply, we still ran into the problems we were before, though at a higher threshold. We decided to use a different power supply which is absolutely massive. This power supply has the ability to set the voltage. Mr. Harlow had noted that the hoverboard motors generally run on 36 volts, while we had been running them with 24. We tested out the new power supply on only the hoverboard motor, but got no change in results.
+Using the larger power supply, we still ran into the problems we were before, though at a higher threshold. That being said, we were able to successfully calibrate the motor once and use it to spin the arm around. We decided to use a different power supply which is absolutely massive. This power supply has the ability to set the voltage. Mr. Harlow had noted that the hoverboard motors generally run on 36 volts, while we had been running them with 24. We tested out the new power supply on only the hoverboard motor, but got no change in results.
 
 ## Friday
-Set up beast on sand table. made it calibrate. got stuck in some places. found wheel rubbing in some places. spacer was made. much smoother. seems good, but control loop is kind of slow to react. want new transmission
+Today Dylan and I moved the large power supply over to the sand table. With the additional power of this supply, successful calibration was consistent. We noticed that the arm had more trouble moving in some areas than others. At first, we thought this was just caused by an unevenness in the table (which there was some amount of), but Dylan discovered that when the arm moves in a certain direction at certain points in its rotation, the end wheel rubs against the metal block to which it is attached. This causes some friction which slows down the motion, giving the irregular patterns we had observed. A spacer got made to stop the friction and this problem was solved. The arm now spins smoothly! The only issue is that the control loop seems fairly slow to respond. This may be solvable by changing gain values, but I think a better solution is to increase the ratio on the transmission.
 
 Albert found way to connect to specific odrive after finding which usb address it was connected to. I made a script which automatically finds the address and puts the odrives in a list.
 ```python
 import usb.core
 import odrive
-dev = usb.core.find(find_all=1, idVendor=0x1209, idProduct=0x0d32)
+dev = usb.core.find(find_all=1, idVendor=0x1209, idProduct=0x0d32) # id numbers are specific to ODrive boards
 od = []
 try:
     while True:
