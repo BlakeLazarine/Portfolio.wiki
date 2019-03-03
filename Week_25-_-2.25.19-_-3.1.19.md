@@ -6,15 +6,14 @@ I decided to test out the second hoverboard motor bought by the DPEA to see if t
 ## Tuesday
 Now that I have a working hoverboard motor, I switched out the rubber encasing that was on it with the encoder mount encasing from the first motor. After doing this I tested running the hoverboard motor with closed loop control from the encoder. This worked really well! The only problem was that Mr. Harlow and I noticed the end shaft is slightly bent, likely due to being dropped or something of that nature. We brought the hoverboard setup to the machine shop and began re-centering it with a lathe once again. Now that the motor spins more smoothly, the finish on the cut is much nicer.
 ## Wednesday
-In the morning, the first thing I did was finish up lathing the encoder shaft down to 5 mm. When doing this, I noticed that the hoverboard motor can get very very hot
-Finished re-lathing the cover
-tested again, its all good!
-Made system which turns the motor 90 degrees then switched direction
+In the morning, the first thing I did was finish up lathing the encoder shaft down to 5 mm. When doing this, I noticed that the hoverboard motor can get very very hot. In the future, we will need to find a way to actively cool the motor while it is in use, as I think heat was responsible for shutting down the motor once.
+After this was done, I put the encoder back on the motor and found that it still worked and is now centered.
+With the time I had left I worked on a script which ran the motor back and forth by 90 degrees.
 ## Thursday
-Paul showed me problem with his system - I fixde it
-worked with Dylan to resolve OVERSPEED error
-set od.axis1.controller.vel_limit_tolerance to 0 to fix this error.
-Made motion tester more consistent
-attached arm to hoverboard motor to find its strength
+Firstly, I worked with Dylan to resolve a problem he had been having with the radial ODrive on the Sandtable. It seemed that as soon as Dylan set the velocity to 20000, a controller OVERSPEED error would occur. After some searching on the forum, I found that another person was having this same problem. Their solution was to set the od.axis0.controller.vel_limit_tolerance to 0. This was the first time I have ever seen this error and I find it very interesting that this happened on the same board as has the problematic port. I am wondering if there are more problems with the board than are apparent right now, but I am not sure about this position.
+
+I spent more of the morning improving the 90 degree script from yesterday. With the motor moving at so slow a speed, the is_busy method is not reliable. I had to include a condition which includes nearness to the end point.
+
+At the end of the day I attached an arm to the hoverboard motor and ran some stress tests. I set the desired position to be directly vertical and set the current limit to be 40 amps. At this limit, the 15A fuse blew. So I decreased the limit to 30A. At the end of the rod, the motor could provide around 15 lbs of force (measured with spring scale). This will be more than enough for the delta arm.
 ## Friday
-looked into making encoder calibration not move the motor so much. found that it was not moving smoothly. Isolated problem to motor direction variable. now it works, but has to calibrate in a certain direction. Tried to run old motor but there was a motor error and would not even do motor calibration. We will never know for sure if this was the cause or not
+Today I focused on making the encoder calibration have the motor rotate less. I found a way of doing this through having the motor rotate until it finds the encoder index point. In order to make the motor calibrate in a certain direction, I changed the od.axis1.motor.config.direction from -1 to 1. After running this type of calibration, the motor ran very clunky. I could still run the standard encoder calibration and then the motor would run smoothly after. I noticed that doing this reset the od.axis1.motor.config.direction back to -1. I ran some more tests, and found that running the index search calibration with motor direction at -1 would keep the motor running smoothly. I have no clue why the motor direction affects clunkiness, but it seems possible that this may have caused the clunkiness of the last hoverboard motor. I tried plugging in the old motor but was not even able to successfully complete motor calibration. 
