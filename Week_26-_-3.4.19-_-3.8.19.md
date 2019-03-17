@@ -26,3 +26,4 @@ MOXI event
 
 ## Friday
 More working with Paul on tilt maze
+Ran more testing on the tilt arm. 
