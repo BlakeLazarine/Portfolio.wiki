@@ -7,5 +7,22 @@ I then removed the motor I was using for weight and found it weighed about 6 pou
 ## Tuesday
 Today I asked Paul to convert my Surface tablet into a Linux device, as Linux is considered to be far better than Windows for programming and working with ODrive. Unfortunately, while my device was being converted, I could not really work very much on my own project. Instead, I spent the morning performing odd-jobs. I cleaned up my desk and the one adjacent. I rummaged upper P1 for stray Hex Keys and put them in the holder. I soldered a few wires for the Guitar project and for the Conference Sand Table. I helped Theo install an encoder for the tilter-maze project. Finally, at the end of the morning, Paul completed the conversion, and I now was in possession of a Linux tablet. In the afternoon, I spent the first 1/2 of the period working with Dylan on a seemingly-problematic ODrive board. This was a new board which we just soldered the connectors onto. However, when we attempted to use the board, the motor on port 1 received ERROR_CURRENT_SENSE_SATURATION on attempted velocity control, which does not have great documentation on its meaning. Our current hope is that there is some remnant flux connecting two wires. The plan is to clean off the ODrive board with acetone and try again. Once this conclusion was reached, I went about installing programs onto my fresh tablet. When the day was over, I noticed that unless the tablet is unplugged, it will power on after instructed to shut down. This is not a serious problem, but if there is an easy fix it would be nice to resolve.
 ## Wednesday
+I started the day getting more familiarized with the Linux environment on my surface. The default way of launching Pycharm on Linux is through running its shell file through a terminal. I tried to find a way of launching the program with the simple slick of a button on the taskbar but was not able to do so. I had Paul look into why the surface could not power all the way off, but he was not able to figure it out. It seems like we need to make some improvements to the Linux distribution before applying it to all the surfaces. I checked in with Dylan to see if washing the board gave good results, but it seems it did not. I created a new position control loop for the arm which uses the ideas I thought of on Monday. Testing this out showed it to be effective.
+```python
+def go_to(pos):
+    if(abs(ax.get_pos() - pos) > 50):
+        ax.set_pos(pos)
+    elif(abs(ax.get_pos() - pos) > 5):
+        ax.set_vel(4 * (pos  ax.get_pos()))
+    elif:
+        ax.set_vel(0)
+```
 ## Thursday
+When I got to class today, I noticed that one of the screws holding together the frame for the hoverboard motor had broken.
+
+helped paul with tilt maze
+
+MOXI event
+
 ## Friday
+More working with Paul on tilt maze
