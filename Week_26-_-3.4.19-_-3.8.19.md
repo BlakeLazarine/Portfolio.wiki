@@ -18,9 +18,9 @@ def go_to(pos):
         ax.set_vel(0)
 ```
 ## Thursday
-When I got to class today, I noticed that one of the screws holding together the frame for the hoverboard motor had broken.
+Today I began working with Paul on the tilter maze. He was having trouble controlling the central motor. At first, he believed the problem to lie in the ODrive board, but after trying a second one and having the same problems he called me over to help. When I arrived I immediately believed the problem to be with the calibration current. It had seemed that not enough was being supplied to rotate the heavy disc. I increased the requested current but we were still having some strange connection issues. I brought over the batteries I was using for the hoverboard motor but this did not resolve the problem. Increasing the calibration current did help the situation, and calibration was sometimes successful, but we could not control the motor afterwards. 
 
-helped paul with tilt maze
+When I got to class today, I noticed that one of the screws holding together the frame for the hoverboard motor had broken.
 
 MOXI event
 
