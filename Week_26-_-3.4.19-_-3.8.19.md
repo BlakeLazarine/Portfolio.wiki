@@ -18,12 +18,15 @@ def go_to(pos):
         ax.set_vel(0)
 ```
 ## Thursday
-Today I began working with Paul on the tilter maze. He was having trouble controlling the central motor. At first, he believed the problem to lie in the ODrive board, but after trying a second one and having the same problems he called me over to help. When I arrived I immediately believed the problem to be with the calibration current. It had seemed that not enough was being supplied to rotate the heavy disc. I increased the requested current but we were still having some strange connection issues. I brought over the batteries I was using for the hoverboard motor but this did not resolve the problem. Increasing the calibration current did help the situation, and calibration was sometimes successful, but we could not control the motor afterwards. 
+Today I began working with Paul on the tilter maze. He was having trouble controlling the central motor. At first, he believed the problem to lie in the ODrive board, but after trying a second one and having the same problems he called me over to help. When I arrived I immediately believed the problem to be with the calibration current. It had seemed that not enough was being supplied to rotate the heavy disc. I increased the requested current but we were still having some strange connection issues. I brought over the batteries I was using for the hoverboard motor but this did not resolve the problem. Increasing the calibration current did help the situation, and calibration was sometimes successful, but we could not control the motor afterward. 
 
-When I got to class today, I noticed that one of the screws holding together the frame for the hoverboard motor had broken.
+When I got to class today, I noticed that one of the screws holding together the frame for the hoverboard motor had broken. Part of the screw remained inside the block. Mr. Harlow advised I put the block in the mill and drill a small hole in the screw. I did this and then lightly hammered a star screwdriver until it had a firm grip on the screw. I then turned the driver and extracted the screw.
 
-MOXI event
-
+On Thursday evening, I went to MOXI for the DPEA showcase. Molly and I presented the Bernoulli Golf project, which we had worked on earlier this year. At MOXI, I saw a few physical changes to the Bernoulli: change in air cone, change in rubber, and the addition of screw-lock. I had been aware of these changes, but this was the first time I actually saw the changes.
+[[images/Week26/screw.JPG]]
 ## Friday
-More working with Paul on tilt maze
+In the morning I worked with Paul further on the tilt maze. We were having an issue where communication with the ODrive was not stable and the board would "disappear" a few seconds after setting the system into closed loop control. We ran odrivetool in verbose mode, and saw large amounts of [errno 5] input/output errors whenever there was data transferred between the surface and the ODrive. We noticed that tab-complete ability was cutting in and out even while the ODrive had not "disappeared." Another interesting thing we noticed was that when we set the ODrive current limit to a high value and had the motor running at a constant velocity, very little torque was required to halt the movement.
+
+In the afternoon I ran more work with the hoverboard motor. Albert had told me about a new version of the ODrive firmware which included new trajectory control mechanisms. I decided to try this firmware and after updating it and getting the whole system configured, I received a motor error. I have received this error while using firmware 0.4.7. It was because of this that I initially downgraded to 0.4.6. I had hoped that firmware 0.4.8 had fixed this but apparently it did not. I then downgraded the firmware and reconfigured the system.
+
 Ran more testing on the tilt arm. 
