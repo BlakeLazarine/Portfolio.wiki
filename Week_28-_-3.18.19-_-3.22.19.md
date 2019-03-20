@@ -6,6 +6,15 @@ I also helped Leo finalize and test his electronics. We used a circuit diagram t
 
 In the afternoon I started looking into ODrive custom firmware development. There was a community post which claimed that someone had made a branch of the ODrive firmware which implemented using GPIO pins (such as for a limit switch). This branch does not have a compiled version, so I need to look into converting firmware code into a usable format. The ODrive documentation gives a way of doing this, but I ran into trouble when installing the required packages. The problems I encountered, however, give seemingly-useful error messages which should hopefully allow me to resolve the issue quickly. I also tried looking into the firmware code to see how I could use a limit switch but was not able to find anything useful in the amount of time I spent on it.
 ## Tuesday
+Today I focused on the endeavor for creating custom firmware. I was able to make some progress in the errors when ```make``` is run in the Firmware directory. The first step was in renaming the file tup.config.detault to tup.config and uncommenting the line stating the board version. After this occurred I ran into a whole new set of errors. It seems like I do not have all the prerequisite packages for development. I noticed one of the errors mentioned trouble with python. The ODrive firmware development guide claims that running ```python --version``` should return version 3.7 or higher. I found 2 problems with this. Firstly, running python gave python2, not python3. Secondly, the version of python3 that is installed is 3.6, not 3.7. I solved this by editing the bashrc file to make python an alias for python3. I then attempted to upgrade my python3 to 3.7. I was able to do this, but in doing so accidentally removed an aspect of python which the whole of Ubuntu GUI relies on. So now my Surface functions solely as a terminal. While it is still functional, this is less than ideal. I spoke with Paul about fixing this and he says it seems doable but he does not have experience in this realm. Worst case scenario, I reinstall Ubuntu. Luckily, I can still use the terminal, so I can still edit files, use git, run ipython and odrivetool. I should be fine for the time being. After doing this I was still having errors with ```make```. When I ran ```sudo apt-get install gcc-arm-embedded``` I was greeted with an error stating that this process was trying to overwrite a file used by another package. I did some online searching and found what seems to be a solution. For a similar problem, the solution was to run
+```
+sudo dpkg -i --force-overwrite /var/cache/apt/archives/nvidia-340_340.107-0ubuntu0~gpu18.04.1_amd64.deb
+```
+
+```
+sudo apt -f install
+```
+ I should be able to replace the long term with the one specific to my case. I was not able to test this by the end of the day but will do so next time I have the opportunity.
 ## Wednesday
 ## Thursday
 ## Friday
