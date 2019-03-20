@@ -16,5 +16,9 @@ sudo apt -f install
 ```
  I should be able to replace the long term with the one specific to my case. I was not able to test this by the end of the day but will do so next time I have the opportunity.
 ## Wednesday
+Today I was only in the DPEA for 15 minutes or so before leaving for a field trip to the Montecito Bank and Trust data center. In this amount of time, though, I was able to test my idea from the end of yesterday with the long overwrite command. This was successful! It created ODriveFirmware.elf and ODriveFirmware.hex files which I should be able to easily send over to the ODrive board. Next I will look into using the GPIO pins on the ODrive.
+
+The field trip was really interesting. We got to see the large IT setup and extensive security measures taken for bank datacenters. One thing that stood out to me was the similarity to the DPEA's datacenter and servers. Of course, the one at the bank was far more elaborate, but they both have the goals of storing and backing up data safely while providing connection and services to large numbers of connected devices. I predicted that there must be strong security mechanisms in place, but was still surprised while being told about how every single base seemed to be covered. I was also surprised by the extent of redundancy and resilience of the data, such as how replacement parts are ready on standby for when they are needed, or how a complete failure of the data center would cause only a brief period of system failure (moments for some functionality, a few hours for complete functionality).
+
 ## Thursday
 ## Friday
