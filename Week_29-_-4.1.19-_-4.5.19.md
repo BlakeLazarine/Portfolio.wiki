@@ -23,5 +23,8 @@ In 6th period I finished assembling and started to test. First, I tested separat
 [[images/Week29/tues1.JPG]]
 [[images/Week29/tues2.JPG]]
 ## Wednesday
+I spent the first half of my time in the DPEA today cleaning up my workstation. I had quite a bit of spare parts and loose screws around the desk I work at, which now is mostly put away.
+
+After this, I made the system for attaching the voltage converter board onto the tilter maze. I wanted to do this well, so I used calipers and a high-precision ruler to make markings in chosen points before drilling and tapping.
 ## Thursday
 ## Friday
