@@ -21,4 +21,17 @@ Today I was only in the DPEA for 15 minutes or so before leaving for a field tri
 The field trip was really interesting. We got to see the large IT setup and extensive security measures taken for bank datacenters. One thing that stood out to me was the similarity to the DPEA's datacenter and servers. Of course, the one at the bank was far more elaborate, but they both have the goals of storing and backing up data safely while providing connection and services to large numbers of connected devices. I predicted that there must be strong security mechanisms in place, but was still surprised while being told about how every single base seemed to be covered. I was also surprised by the extent of redundancy and resilience of the data, such as how replacement parts are ready on standby for when they are needed, or how a complete failure of the data center would cause only a brief period of system failure (moments for some functionality, a few hours for complete functionality).
 
 ## Thursday
+When I first arrived today, the GUI had returned due to the kind and generous work of Paul Grosen. There was one problem, I had no terminal. I tried searching for my problem, and it seemed that people were using something called xterm to reinstall the standard terminal, but I could not find a way of installing xterm without having access to a terminal in the first place. I spent some more time troubleshooting this before Paul showed me that using specific key combinations you could temporarily switch to using Ubuntu in terminal mode. From here I could easily reinstall the standard terminal.
+
+Today I worked on uploading and testing various 3rd-party versions of ODrive firmware. I followed an ODrive forum post regarding the use of endstops. A user named Wetmelon developed a branch of ODrive which made use of these a few months ago. I found the most recent version of this firmware and uploaded it to the board, but when I followed Wetmelon's instructions of usage, I was not able to find the options described. I tried using an older version of the branch, but when I did this I was not able to connect to the ODrive over USB.
 ## Friday
+In the morning I started by retry-ing the most recent version of the endstops firmware. I figured it was possible that Wetmelon simply moved the relating fields to a different location. After not very much searching I found them! I spent the rest of the day testing how to use the endstops. At first I was not able to see any signs of life, but switching GPIO pins seemed to work. It appears that GPIO pin 1 does not function (at least on the board I am using), but pin 2 does. When the pin is pressed while the motor is set to be running, a custom error is thrown, which stops the motion.
+
+The process of setting up a limit-switch based endstop is as follows:
+```python
+import odrive
+od = odrive.find_any()
+od.axis1.min_endstop.config.gpio_num = 2
+od.axis1.min_endstop.config.is_active_high = True
+od.axis1.axis1.min_endstop.config.enabled = True
+```
