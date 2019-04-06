@@ -27,4 +27,15 @@ I spent the first half of my time in the DPEA today cleaning up my workstation. 
 
 After this, I made the system for attaching the voltage converter board onto the tilter maze. I wanted to do this well, so I used calipers and a high-precision ruler to make markings in chosen points before drilling and tapping.
 ## Thursday
+I started the day by finalizing the circuit I was installing yesterday which scaled down the signal voltage from a proximity sensor on the tilter maze. The next step is to create mounts for the sensor and the object it senses. The best way to design these is with solidworks, so I began installing the program onto my laptop.
+
+Since I was last in the DPEA, Taylor had finished manufacturing the mounting plate for the hoverboard motors and has delivered it to me for programming. Today I installed the motor into the mounts and resumed programming. My tests seemed to go well. Once I got the vel gain right (0.001), the motion was very smooth and well-controlled. Once the endstop is installed on the plate, I will start the actual programming of the device to control the motors how we so desire.
+
+In the afternoon I discussed with Mr. Harlow the direction we want to go with the proximity sensor. The large disc is going to have an attached acrylic plate which sticks out a little bit and holds a screw just above a proximity sensor. I then began CAD-ing a design for this.
 ## Friday
+I spent most of the morning CAD-ing the two plates I am designing for the tilter maze. It has been quite a while since I last used Solidworks so I was a little bit rusty, but I was able to pick it up quickly enough.
+
+In the afternoon, Dylan showed me the new transmission for the conference sand table. This new transmission has a 600:1 ratio, so it is able to move in a very controlled manner. At first, we were having some connection issues, but this was only when we were connecting to Dylan's surface which runs windows. Once I tried using my linux tablet, the problems all went away. The motor is just barely able to spin fast enough for the arm to rotate at the speed we want. This means that there is very little load on the motor while it is accelerating/decelerating. We will need to be mindful of not spinning the arm manually from the tabletop, as the transmission may make the motor spin far faster than would be good for the circuit. 
+[[images/Week29/screwbracket.PNG]]
+[[images/Week29/proxhold.PNG]]
+Nathan helped me take my CAD models to the laser cutter and have them cut into a piece of 1/8" acrylic. This worked well, on Monday I will install the plate into my project and hope my measurements were correct.
