@@ -36,6 +36,8 @@ In the afternoon I discussed with Mr. Harlow the direction we want to go with th
 I spent most of the morning CAD-ing the two plates I am designing for the tilter maze. It has been quite a while since I last used Solidworks so I was a little bit rusty, but I was able to pick it up quickly enough.
 
 In the afternoon, Dylan showed me the new transmission for the conference sand table. This new transmission has a 600:1 ratio, so it is able to move in a very controlled manner. At first, we were having some connection issues, but this was only when we were connecting to Dylan's surface which runs windows. Once I tried using my linux tablet, the problems all went away. The motor is just barely able to spin fast enough for the arm to rotate at the speed we want. This means that there is very little load on the motor while it is accelerating/decelerating. We will need to be mindful of not spinning the arm manually from the tabletop, as the transmission may make the motor spin far faster than would be good for the circuit. 
+
 [[images/Week29/screwbracket.PNG]]
 [[images/Week29/proxhold.PNG]]
+
 Nathan helped me take my CAD models to the laser cutter and have them cut into a piece of 1/8" acrylic. This worked well, on Monday I will install the plate into my project and hope my measurements were correct.
