@@ -7,6 +7,12 @@ Paul also pointed out to me that it would be better to have the sensor holder mo
 In the afternoon, I tightened the screw holding the sensor holder too much and the acrylic broke. This only made me more committed to remaking the plate, but with a few modifications this time.
 [[images/Wk30/mon.PNG]]
 ## Tuesday
+In the morning I worked mostly on the hoverboard motor setup. First, I soldered wires onto a limit switch and plugged them into the ODrive GPIO pins. At first, I tried connecting them to high voltage and input, but this did not have the state changing when the switch was pressed. I found that the connection needs to be made between ground and the input in order for a signal to be sent. Once I set the switch up, I started working on the programming. I had to set the vel_limit_tolerance to 0 to prevent a control error, but other than that everything worked very well. The homing with the endstop went well and I could control it smoothly. Next step is to use encoder index for calibration rather than a full offset calibration.
+
+In the afternoon I laser cut the second version of the proximity sensor holder. I ran into a few problems as this was the first time I used the laser cutter on my own, but was ultimately successful. I then installed the plate and sensor into the Tilter Maze and tested. Everything worked! The sensor was detecting the screw and sending data.
+
+I then helped Taylor in moving the hoverboard motor mounts to the other side of the plate, as the plate is not symmetrical and the parts were initially put on the wrong side.
+[[images/Wk30/tues.JPG]]
 ## Wednesday
 ## Thursday
 ## Friday
