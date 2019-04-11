@@ -14,5 +14,10 @@ In the afternoon I laser cut the second version of the proximity sensor holder. 
 I then helped Taylor in moving the hoverboard motor mounts to the other side of the plate, as the plate is not symmetrical and the parts were initially put on the wrong side.
 [[images/Wk30/tues.JPG]]
 ## Wednesday
+I started the day by replacing the graphics card in Donna's computer. This was a pretty straightforward process, but I did need to update the video driver.
+
+I then spoke with Paul about the direction of the tilter maze. He is working on a custom version of the code which implements receiving sensor data from GPIO pins without going through the restrictions of Wetmelon's endstop branch. He says he is almost done with it, and now that the sensor is in place things should move pretty quickly.
+
+I worked with the Conference Sand Table group to troubleshoot some problems they have been having. Even though this was not happening at the start of the day, the power supply was not able to keep up when the central motor ODrive was told to run motor calibration. We ran a number of tests to isolate the problem, and it seems the problem follows the motor. We hypothesize that a screw went too far into the motor and damaged some of the coils. Interestingly, we have had no problems while using the large external power supply. For the time being, we will use this supply until we are certain about the source of the problem and have a permanent solution to it.
 ## Thursday
 ## Friday
