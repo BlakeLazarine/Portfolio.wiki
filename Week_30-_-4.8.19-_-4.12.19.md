@@ -20,4 +20,9 @@ I then spoke with Paul about the direction of the tilter maze. He is working on 
 
 I worked with the Conference Sand Table group to troubleshoot some problems they have been having. Even though this was not happening at the start of the day, the power supply was not able to keep up when the central motor ODrive was told to run motor calibration. We ran a number of tests to isolate the problem, and it seems the problem follows the motor. We hypothesize that a screw went too far into the motor and damaged some of the coils. Interestingly, we have had no problems while using the large external power supply. For the time being, we will use this supply until we are certain about the source of the problem and have a permanent solution to it.
 ## Thursday
+Morning - using index search for motor calibration
+set encoder config index search speed to -10
+set vel limit tolerance to 0
+Afternoon - unpackaging and disassembling another hoverboard motor - much harder than the last one, showing that the motors are not completely standardized. Hopefully not a problem
 ## Friday
+I was not at school on Friday
