@@ -20,9 +20,8 @@ I then spoke with Paul about the direction of the tilter maze. He is working on 
 
 I worked with the Conference Sand Table group to troubleshoot some problems they have been having. Even though this was not happening at the start of the day, the power supply was not able to keep up when the central motor ODrive was told to run motor calibration. We ran a number of tests to isolate the problem, and it seems the problem follows the motor. We hypothesize that a screw went too far into the motor and damaged some of the coils. Interestingly, we have had no problems while using the large external power supply. For the time being, we will use this supply until we are certain about the source of the problem and have a permanent solution to it.
 ## Thursday
-Morning - using index search for motor calibration
-set encoder config index search speed to -10
-set vel limit tolerance to 0
-Afternoon - unpackaging and disassembling another hoverboard motor - much harder than the last one, showing that the motors are not completely standardized. Hopefully not a problem
+On Thursday morning, I worked on using index searching for hoverboard motor calibration. I found that I can use this system before homing so that I would not have to have the motor spin a whole 180 degrees in calibration. This is very important as having all three arms move that much could lead to calibration failures or collisions. My tests were all successful. I had to reverse the index search speed from positive 10 to negative 10. There is also a common problem with ODrive where a controller error is given unless the axis.controller.config.vel_limit_tolerance is set to 0
+
+In the afternoon I unpackaged and disassembled another hoverboard motor. Interestingly, this motor required much more force to take apart than the previous ones had been. The rubber on the outside was thicker, the screws were put in tighter, and the magnetic force holding the parts of the motor together were stronger. I was ultimately able to take it apart, but this does show that the hoverboards are not perfectly standardized. Hopefully, this will not be a problem, since I would be operating all of them in a controlled manner.
 ## Friday
 I was not at school on Friday
