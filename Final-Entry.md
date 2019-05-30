@@ -12,6 +12,6 @@ Ther Bernoulli, like the Guitar, is an inherited project limited by the weakness
 
 
 ## Moving Mosaic
-
+Near the end of the year, I started working on the Moving Mosaic project. This project was started this year and deals with using a 2-directional ODrive system to rotate tiles to form a mosaic. I started by installing the electronics for the project and running wiring through power chains. After I did this, I was able to begin programming. Because one of the motors controlled the vertical motion of a heavy part, I had to do considerable amounts of troubleshooting for finding the optimal calibration system. This project was also my first experience working with Kivy. Because I had to make the UI in a short amount of time before Maker Faire, a large amount of it is directly from Leo's code with the Magnetic Dancing Trees project. This still worked pretty well. There are a few mechanical and programmable changes I would like to make to this project, but for the time being it works well enough.
 
 ## Kinetic Maze, Gantry Game, Conference Sand Table
