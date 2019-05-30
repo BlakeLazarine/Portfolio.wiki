@@ -7,3 +7,11 @@ The very first project to receive ODrive support was the Guitar. Last year the G
 Ther Bernoulli, like the Guitar, is an inherited project limited by the weakness of stepper motors. I worked with Molly to replace the motor driving system and completely reorganize the electronics for the project. Once the ODrive was installed, I decided to write the code for the project almost from scratch. The only thing I kept was the fan-controlling code for the arduino. I coded the start sequence and all the troubleshooting that came with it. Further, I included 2 safety systems: a software limit to travel to prevent finger jamming and the cutting of current to the motor if there is too large of resistance for too long. After most of the software and electrical changes had been done, I worked on renovating the surface of the project. I received the project as a barren piece of simple wood. By the time it went to MOXI, though, the project had a green astroturf carpeting with a wooden frame on the top. In January, the Bernoulli began a 3-month lease to MOXI. When it was first sent off, it had a few issues, but I was able to resolve these after not too long.
 
 [[images/Week20/Thurs-2.jpg]]
+
+## Hoverboard Motors
+
+
+## Moving Mosaic
+
+
+## Kinetic Maze, Gantry Game, Conference Sand Table
